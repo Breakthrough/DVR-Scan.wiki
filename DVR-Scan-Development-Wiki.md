@@ -2,16 +2,18 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 
 ------------------------------------------------
 
-## Tasks & Features for Upcoming v1.1 Release
+## Features Under Development & Consideration
+
+### Tasks & Features for Upcoming v1.1 Release
 
  - add flag to manually set framerate if not properly detected from video/camera 
  - add downscaling for faster detection and encoding
 
-## Tasks & Features for Subsequent v1.2 Release
+### Tasks & Features for Subsequent v1.2 Release
 
  - add image masking using a transparent .PNG to determine which parts of the frame should be excluded from motion detection
 
-## Ideas for Future Development
+### Ideas for Future Development
 
  - add support for live videos via video cameras / webcams
  - integration with `mkvmerge`, run directly from DVR-Scan (and/or provide the command string to run)
