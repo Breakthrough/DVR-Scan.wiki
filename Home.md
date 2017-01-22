@@ -10,6 +10,9 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 | :---         | :--- |    :---:      |          :---: |
 | bug-fix | flag to manually set framerate if not properly detected from video/camera  |  N     |  N/A  |
 | feature | downscaling for faster detection and encoding |  N     |  N/A  |
+|   |  |       |   |
+| bug-fix | fix case where motion events were not detected if `-st` / `--start-time` option was set |  Y     |  N/A  |
+| enhance | displays progress bar and estimated time remaining if Python `tqdm` module is installed |  Y     |  N/A  |
 
 ### Tasks & Features for Subsequent v1.2 Release
 
