@@ -24,7 +24,7 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 | feature | image masking with a transparent .PNG to determine which parts of the frame should be excluded from motion detection |  N     |  N/A  |
 |       |   |     |     |
 
-### Ideas Under Consideration Moving Forwards
+### Ideas Under Consideration for Future Releases
 
 | Type | Description | Complete | Issue |
 | :---         | :--- |    :---:      |          :---: |
