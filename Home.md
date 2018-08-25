@@ -13,6 +13,7 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 |       |   |     |     |
 | bug-fix | flag to manually set framerate if not properly detected from video/camera  |  N     |  N/A  |
 | feature | downscaling for faster detection and encoding |  N     |  N/A  |
+| feature | allow rectangular mask to be specified by CLI |  N     |  #3   |
 |       |   |     |     |
 
 
