@@ -8,9 +8,11 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 
 To achieve all goals for v1.2, it's likely a lot will need to change on the command line, as well as internally refactoring the code entirely.  Need to consider retarget as v2.0 and start from a clean slate, especially because default behaviours may be very different.
 
+Another option is to tackle only the minimum for v1.2 to smooth the move to v2.0 (this will likely be the case).
+
 ### Integration w/ ffmpeg
 
-Default to use ffmpeg if available, else revert to using OpenCV VideoWriter and display a warning (but only AVI is allowed as output - what if the user specifies MP4?).  New CLI flags:
+Replace use of OpenCV VideoWriter with ffmpeg - there's no real reason to prefer the VideoWriter method for this use case, and use of ffmpeg directly provides more optimization possibilities.  If a v1.2 release is planned, can consider temporarily reverting to using OpenCV VideoWriter and display a warning (but only AVI is allowed as output - what if the user specifies MP4?).  New CLI flags:
 
  * `-ffmpeg`/`--force-ffmpeg` (optional, if specified, errors if ffmpeg is not available)
  * `-a`/`--override-args` to override params passed to ffmpeg (default should be copy mode)
