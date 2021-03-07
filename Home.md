@@ -2,6 +2,31 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 
 ------------------------------------------------
 
+## Immediate Tasks
+
+### Consider Bumping Version to 2.0
+
+To achieve all goals for v1.2, it's likely a lot will need to change on the command line, as well as internally refactoring the code entirely.  Need to consider retarget as v2.0 and start from a clean slate, especially because default behaviours may be very different.
+
+### Integration w/ ffmpeg
+
+Default to use ffmpeg if available, else revert to using OpenCV VideoWriter and display a warning (but only AVI is allowed as output - what if the user specifies MP4?).  New CLI flags:
+
+ * -ffmpeg/--force-ffmpeg (optional, if specified, errors if ffmpeg is not available)
+ * -a/--override-args to override params passed to ffmpeg (default should be copy mode)
+ * -p/--precise to default to high quality re-encoding for accurate timing of split videos (copy mode is not frame perfect)
+
+### Folder Support
+
+Need to add `-c/--concatenate` to do what `-i` currently does (this changes default behaviour, as specifying `-i` multiple times concatenates right now).
+
+### Parallelization
+
+If `-c` is not specified, and there are multiple inputs, we can run sub-processes simultaneously.
+
+
+------------------------------------------------
+
 ## Roadmap: Features Under Development & Consideration
 
 ### Features Under Development for Upcoming v1.2 Release
