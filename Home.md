@@ -12,13 +12,19 @@ To achieve all goals for v1.2, it's likely a lot will need to change on the comm
 
 Default to use ffmpeg if available, else revert to using OpenCV VideoWriter and display a warning (but only AVI is allowed as output - what if the user specifies MP4?).  New CLI flags:
 
- * -ffmpeg/--force-ffmpeg (optional, if specified, errors if ffmpeg is not available)
- * -a/--override-args to override params passed to ffmpeg (default should be copy mode)
- * -p/--precise to default to high quality re-encoding for accurate timing of split videos (copy mode is not frame perfect)
+ * `-ffmpeg`/`--force-ffmpeg` (optional, if specified, errors if ffmpeg is not available)
+ * `-a`/`--override-args` to override params passed to ffmpeg (default should be copy mode)
+ * `-p`/`--precise` to default to high quality re-encoding for accurate timing of split videos (copy mode is not frame perfect)
 
 ### Folder Support
 
-Need to add `-c/--concatenate` to do what `-i` currently does (this changes default behaviour, as specifying `-i` multiple times concatenates right now).
+Need to add `-c/--concatenate` to explicitly concatenate multiple videos when `-i` is specified multiple times (this changes default behaviour, as specifying `-i` multiple times concatenates right now).
+
+As for folder support, should `-i` support a folder as a path directly?  If so, how should we determine which files to try as videos?  If we take wildcards, what happens in bash?  Is it just easier to add another argument (`-d`/`--directory`)
+
+### Output File Naming
+
+Currently there are no provisions to specify the output filenames.  Allow users to enter a template like PySceneDetect does.  (Aside: Should a different wildcard character be chosen, instead of $, to avoid issues on bash?  Why not just use {VIDEO_NAME}, {EVENT_NUM}, etc...?)
 
 ### Parallelization
 
