@@ -2,17 +2,17 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 
 ------------------------------------------------
 
-## Immediate Tasks
+## DVR-Scan 1.2
 
-### Consider Bumping Version to 2.0
+ - Bugfixes mostly
 
-To achieve all goals for v1.2, it's likely a lot will need to change on the command line, as well as internally refactoring the code entirely.  Need to consider retarget as v2.0 and start from a clean slate, especially because default behaviours may be very different.
+## DVR-Scan 2.0
 
-Another option is to tackle only the minimum for v1.2 to smooth the move to v2.0 (this will likely be the case).
+### Integration w/ PySceneDetect
 
-### Integration w/ ffmpeg
+There is a lot of duplicated code between DVR-Scan and PySceneDetect, as well as more functionality that could be offered to DVR-Scan.
 
-Replace use of OpenCV VideoWriter with ffmpeg - there's no real reason to prefer the VideoWriter method for this use case, and use of ffmpeg directly provides more optimization possibilities.  If a v1.2 release is planned, can consider temporarily reverting to using OpenCV VideoWriter and display a warning (but only AVI is allowed as output - what if the user specifies MP4?).  New CLI flags:
+This would also allow for replacing the OpenCV VideoWriter with ffmpeg - there's no real reason to prefer the VideoWriter method for this use case, and use of ffmpeg directly provides more optimization possibilities.  If a v1.2 release is planned, can consider temporarily reverting to using OpenCV VideoWriter and display a warning (but only AVI is allowed as output - what if the user specifies MP4?).  New CLI flags:
 
  * `-ffmpeg`/`--force-ffmpeg` (optional, if specified, errors if ffmpeg is not available)
  * `-a`/`--override-args` to override params passed to ffmpeg (default should be copy mode)
@@ -36,6 +36,8 @@ If `-c` is not specified, and there are multiple inputs, we can run sub-processe
 ------------------------------------------------
 
 ## Roadmap: Features Under Development & Consideration
+
+TODO: This section is out of date.
 
 ### Features Under Development for Upcoming v1.2 Release
 | Type | Description | Complete | Issue |
