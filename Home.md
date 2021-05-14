@@ -4,6 +4,10 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 
 ## DVR-Scan 2.0
 
+### CUDA Support
+
+Now that the OpenCV Python bindings support the GPU module, DVR-Scan should provide support for using them.  For now, an explicit flag will be added (e.g. `-g/--gpu`).  Also need to see if OpenCL/Vulkan works as well.
+
 ### Integration w/ PySceneDetect
 
 There is a lot of duplicated code between DVR-Scan and PySceneDetect, as well as more functionality that could be offered to DVR-Scan.
