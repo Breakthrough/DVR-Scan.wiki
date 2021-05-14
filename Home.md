@@ -30,6 +30,11 @@ Currently there are no provisions to specify the output filenames.  Allow users 
 
 If `-c` is not specified, and there are multiple inputs, we can run sub-processes simultaneously.
 
+### GUI
+
+andy-verstraeten has provided a proof of concept in the `guidev` branch (#37), which should be cleaned up and provided as an official GUI.  There are some minor issues with scaling/resizing of certain windows, and might want to rethink the overall UI (might need to consult a UX designer), however, Andy's work does a great job at demonstrating the potential and is a good base to work off of.
+
+
 
 ------------------------------------------------
 
