@@ -2,10 +2,6 @@ Welcome to the DVR-Scan wiki, used for development specific book-keeping and ide
 
 ------------------------------------------------
 
-## DVR-Scan 1.2
-
- - Bugfixes mostly
-
 ## DVR-Scan 2.0
 
 ### Integration w/ PySceneDetect
@@ -27,6 +23,8 @@ As for folder support, should `-i` support a folder as a path directly?  If so, 
 ### Output File Naming
 
 Currently there are no provisions to specify the output filenames.  Allow users to enter a template like PySceneDetect does.  (Aside: Should a different wildcard character be chosen, instead of $, to avoid issues on bash?  Why not just use {VIDEO_NAME}, {EVENT_NUM}, etc...?)
+
+## DVR-Scan 2.1
 
 ### Parallelization
 
